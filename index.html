@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillSwap – Trade what you know for what you want to learn</title>
+  <meta name="description" content="SkillSwap matches people who can teach each other. List what you offer and want, get two-way matches, and send swap requests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" data-view="discover">SkillSwap</a>
+    <nav id="nav" aria-label="Main">
+      <button data-view="discover">Discover</button>
+      <button data-view="matches">Matches <span class="count" id="c-matches"></span></button>
+      <button data-view="requests">Requests <span class="count" id="c-requests"></span></button>
+      <button data-view="profile">My profile</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>You teach one thing.<br>They teach another.</h1>
+      <p>List the skills you offer and the ones you want. SkillSwap only suggests people where both sides get something.</p>
+      <button class="btn primary" data-view="profile">Add your skills</button>
+      <button class="btn" data-view="matches">See my matches</button>
+    </div>
+    <div class="swap" id="swap-demo" aria-label="Example of a two-way match"></div>
+  </section>
+
+  <main id="app"></main>
+
+  <div class="modal" id="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <footer>SkillSwap · Gen AI assessment project · Data is saved in your browser (localStorage)</footer>
+  <script src="app.js"></script>
+</body>
+</html>
